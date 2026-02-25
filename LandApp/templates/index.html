@@ -1,0 +1,37 @@
+{% load static %}
+<html>
+<head>
+<title>GreenLand</title>
+<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+<link rel="stylesheet" type="text/css" href="{% static 'style.css' %}"/>
+</head>
+<body>
+<div id="wrapper">
+	<div id="header">
+		<div id="logo">
+			<center><font size="4" color="black">A Scalable Blockchain-AI Framework for Transparent Land Ownership Verification and Intelligent Fraud Detection
+</font></center></font>
+		</div>
+		<div id="slogan">
+			
+		</div>
+	</div>
+	<div id="menu">
+		<ul><center>
+	  <li><a href="{% url 'index' %}"><font size="" color="black">Home</a></font></li>
+      <li><a href="{% url 'BuyerLogin' %}"><font size="" color="black">Buyer Login</a></li>
+	   <li><a href="{% url 'SellerLogin' %}"><font size="" color="black">Seller Login</a></li>
+     <li><a href="{% url 'Register' %}"><font size="" color="black">New User Signup Here</a></li>	
+		</center></ul>
+		<br class="clearfix" />
+	</div>
+	<div id="splash">
+		<img class="pic" src="{% static 'images/investor.jpg' %}" width="870" height="230" alt="" />
+	</div>
+	<br/>
+	<p align="justify"><font size="3" style="font-family: Comic Sans MS" color="black"><center>
+		A Scalable Blockchain-AI Framework for Transparent Land Ownership Verification and Intelligent Fraud Detection
+
+</p>
+</body>
+</html>
